@@ -1,0 +1,4 @@
+owner: tek (Kevin approved the ~6 GB build 2026-11-24). Live dependency, do not remove.
+what: formal-conjectures @ ee50fcb + Mathlib build (.lake, 7.8 GB) = the Lean environment for the physics-agent bench (PA_FC) and PR #1 checks. Clean upstream clone, nothing local to lose; rebuild = `lake exe cache get && lake build FormalConjecturesUtil FormalConjecturesForMathlib` (~5 min).
+who continues: tek bench workers (/Users/kvn/workspace/wt/physics-agent-bench) and cron d4014b0003dc.
+remove when: the bench is retired or moved to another host; then also remove /Users/kvn/workspace/wt/physics-agent-elan.
